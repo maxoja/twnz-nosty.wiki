@@ -6,9 +6,9 @@ Realistically speaking with a bit of pessimism (which is also part of being real
 
 Here's the priority order
 - Critical bug that kill the user flow
-- Not mainly but inherently improve DX
 - Something that can't be easily undone/change later
    - This includes technical and CRM perspective
+- Not mainly but inherently improve DX
 - Improvements that contribute to first impression, relationship with client
 
 What not to do
