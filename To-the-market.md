@@ -8,6 +8,7 @@ Here's the priority order
 - Critical bug that kill the user flow
 - Not mainly but inherently improve DX
 - Something that can't be easily undone/change later
+   - This includes technical and CRM perspective
 - Improvements that contribute to first impression, relationship with client
 
 What not to do
